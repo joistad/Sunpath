@@ -2,6 +2,8 @@
 
 A year of sunrise & sunset, anywhere on Earth.
 
+![Sunpath Daylight hours view for Oslo, Norway, showing day length across the year](docs/screenshot.png)
+
 ### 👉 [Open the live app](https://joistad.github.io/sunpath/)
 
 An interactive, zero-dependency web app that visualises sunrise, sunset, solar noon, and civil twilight for every day of the year, for any location on the planet.
