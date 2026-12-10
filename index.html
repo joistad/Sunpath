@@ -165,6 +165,9 @@
   .stat .v{font-size:16px;font-weight:600;margin-top:2px}
 
   footer{color:var(--muted);font-size:12px;margin-top:16px;text-align:center}
+  .star-cta{margin:4px 0 14px;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .star-cta .btn{text-decoration:none;font-weight:600}
+  .star-cta .btn svg{color:var(--noon-color)}
 
   .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
   .btn{background:var(--btn-bg);border:1px solid var(--btn-border);color:var(--ink);
@@ -339,6 +342,13 @@
   </div>
 
   <footer>
+    <div class="star-cta">
+      <span data-i18n="starAsk">Find Sunpath useful? A star on GitHub helps others find it.</span>
+      <a class="btn" href="https://github.com/joistad/sunpath" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span data-i18n="starOnGitHub">Star on GitHub</span>
+      </a>
+    </div>
     <div data-i18n-html="footerCredits">Positions computed with the NOAA solar algorithm · Location search by <a href="https://www.openstreetmap.org/copyright" style="color:var(--muted)">OpenStreetMap / Nominatim</a></div>
     <div style="margin-top:6px">
       <span data-i18n="madeBy">Made by</span>
@@ -387,6 +397,8 @@ const I18N = {
     footerCredits: 'Positions computed with the NOAA solar algorithm · Location search by <a href="https://www.openstreetmap.org/copyright" style="color:var(--muted)">OpenStreetMap / Nominatim</a>',
     madeBy: "Made by",
     sourceOnGitHub: "Source on GitHub",
+    starAsk: "Find Sunpath useful? A star on GitHub helps others find it.",
+    starOnGitHub: "Star on GitHub",
     civilDawn: "Civil dawn",
     civilDusk: "Civil dusk",
     daylight: "Daylight",
@@ -448,6 +460,8 @@ const I18N = {
     footerCredits: 'Posisjoner beregnet med NOAAs solalgoritme · Stedssøk via <a href="https://www.openstreetmap.org/copyright" style="color:var(--muted)">OpenStreetMap / Nominatim</a>',
     madeBy: "Laget av",
     sourceOnGitHub: "Kildekode på GitHub",
+    starAsk: "Har du nytte av Sunpath? En stjerne på GitHub hjelper andre å finne den.",
+    starOnGitHub: "Gi en stjerne på GitHub",
     civilDawn: "Borgerlig morgengry",
     civilDusk: "Borgerlig skumring",
     daylight: "Dagslys",
@@ -509,6 +523,8 @@ const I18N = {
     footerCredits: 'NOAA太陽位置アルゴリズムによる計算 · 場所検索は<a href="https://www.openstreetmap.org/copyright" style="color:var(--muted)">OpenStreetMap / Nominatim</a>',
     madeBy: "作者：",
     sourceOnGitHub: "GitHubのソースコード",
+    starAsk: "Sunpathが役に立ったら、GitHubでスターを付けてください。ほかの人が見つけやすくなります。",
+    starOnGitHub: "GitHubでスターを付ける",
     civilDawn: "市民薇明",
     civilDusk: "市民薇光",
     daylight: "明るさ",
